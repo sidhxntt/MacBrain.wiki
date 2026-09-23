@@ -1,6 +1,6 @@
 # Features: the MacBrain experience
 
-This page separates the user-visible product surface from the source-level implementation. For owners, safeguards, and tests, use the [[Engineering-Implementation-Guide|engineering implementation guide]].
+This page separates the user-visible product surface from the source-level implementation. For owners, safeguards, and tests, use the [engineering implementation guide](Engineering-Implementation-Guide).
 
 ## System-wide sidebar — implemented foundation
 

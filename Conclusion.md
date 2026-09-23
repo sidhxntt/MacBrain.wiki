@@ -14,6 +14,6 @@ The build order is the architecture. The native panel comes first because system
 
 ## Suggested reading paths
 
-New contributors should read [[Overview|Overview]], [[Architecture|Architecture]], and [[Engineering-Challenges|Engineering challenges]]. Engineers changing a feature should start at the [[Engineering-Implementation-Guide|implementation guide]], then read its relevant [phase narrative](Home#how-macbrain-was-built) and tests. Release work should use [[Development-and-Verification|Development and verification]], the stress/acceptance artifacts, and [[Roadmap-and-Delivery-Status|Roadmap]] rather than treating a test run as the complete operational story.
+New contributors should read [Overview](Overview), [Architecture](Architecture), and [Engineering challenges](Engineering-Challenges). Engineers changing a feature should start at the [implementation guide](Engineering-Implementation-Guide), then read its relevant [phase narrative](Home#how-macbrain-was-built) and tests. Release work should use [Development and verification](Development-and-Verification), the stress/acceptance artifacts, and [Roadmap](Roadmap-and-Delivery-Status) rather than treating a test run as the complete operational story.
 
 MacBrain is therefore best understood as an explicit local-knowledge architecture: source access, committed storage, scoped retrieval, evidence, inference, and user-visible control remain separate on purpose. That separation is what allows richer connectors and future actions to be added without erasing the product’s privacy and provenance contract.

@@ -1,6 +1,6 @@
 # Engineering implementation guide
 
-This is the code-facing companion to [[Features|Features]] and [[Engineering-Challenges|Engineering challenges]]. It identifies the owning components, the safety boundary, and the available verification evidence. Paths use the current Swift target name `MacBrain`, which is also the published product name.
+This is the code-facing companion to [Features](Features) and [Engineering challenges](Engineering-Challenges). It identifies the owning components, the safety boundary, and the available verification evidence. Paths use the current Swift target name `MacBrain`, which is also the published product name.
 
 | Feature group | Primary ownership | Safety / failure boundary | Verification evidence |
 | --- | --- | --- | --- |
@@ -38,4 +38,4 @@ The important ordering is intentional: routing and source scope happen before re
 
 ## Verification boundary
 
-`swift test` is the broad local regression command. It proves deterministic behavior covered by the test environment, not TCC dialogs, full-screen/Spaces behavior, a local Ollama installation, browser-profile format compatibility, or performance under a real personal corpus. Those conditions belong to the manual acceptance work in [[Development-and-Verification|Development and verification]] and [[Phase-10-Hardening-and-Release|Phase 10]].
+`swift test` is the broad local regression command. It proves deterministic behavior covered by the test environment, not TCC dialogs, full-screen/Spaces behavior, a local Ollama installation, browser-profile format compatibility, or performance under a real personal corpus. Those conditions belong to the manual acceptance work in [Development and verification](Development-and-Verification) and [Phase 10](Phase-10-Hardening-and-Release).

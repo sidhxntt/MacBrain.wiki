@@ -35,10 +35,10 @@ SwiftUI workspace + AppKit sidebar policy
       evidence policy → streaming local inference → cited response
 ```
 
-SwiftUI renders the experience; AppKit owns panel and display behavior. SQLite is the durable local record. Connector and retrieval services work off the main actor. Ollama is the current local provider boundary, not a cloud fallback. See [[Architecture|Architecture]] for the ownership rules.
+SwiftUI renders the experience; AppKit owns panel and display behavior. SQLite is the durable local record. Connector and retrieval services work off the main actor. Ollama is the current local provider boundary, not a cloud fallback. See [Architecture](Architecture) for the ownership rules.
 
 ## What is real now, and what is still a boundary?
 
 The repository contains a substantial native shell, SQLite persistence, connector lifecycle, lexical/hybrid retrieval, evidence/citation policy, local Ollama integration, chat streaming, memory controls, and focused tests. Actual macOS permissions, local model availability, browser storage formats, and multi-display behavior still need machine-specific acceptance evidence.
 
-Email/calendar/reminder writes, continuous screen or clipboard collection, bundled MLX/`llama.cpp` inference, and autonomous coding actions are planned directions, not current guarantees. The [[Roadmap-and-Delivery-Status|roadmap]] and individual [phase narratives](Home#how-macbrain-was-built) make those distinctions explicit.
+Email/calendar/reminder writes, continuous screen or clipboard collection, bundled MLX/`llama.cpp` inference, and autonomous coding actions are planned directions, not current guarantees. The [roadmap](Roadmap-and-Delivery-Status) and individual [phase narratives](Home#how-macbrain-was-built) make those distinctions explicit.
