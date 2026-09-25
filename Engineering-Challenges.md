@@ -2,7 +2,7 @@
 
 MacBrain may look like a sidebar, but its difficult work happens between a user granting narrowly scoped access and a model rendering a claim with a citation. The app must keep macOS desktop behavior predictable, personal data consentful, local search internally consistent, and model output tied to evidence.
 
-Each section states the user-facing failure first, then the underlying engineering problem, the repository treatment, evidence, and the boundary that remains. The [implementation guide](Engineering-Implementation-Guide) maps these claims to the owning code and tests.
+Each section states the user-facing failure first, then the underlying engineering problem, the repository treatment, evidence, and the boundary that remains. The [implementation guide](https://github.com/sidhxntt/MacBrain/wiki/Engineering-Implementation-Guide) maps these claims to the owning code and tests.
 
 ## Useful terms
 
